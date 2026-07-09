@@ -5,13 +5,13 @@
 
 StudyBuddy is a modern, clean, and responsive landing page designed for an educational platform.
 
-## 🚀 Live Demo
+##  Live Demo
 *(Optional: If you deploy your project on GitHub Pages, Netlify, or Vercel, paste the link here)*
 - Live Preview: [Insert Link Here]
 
 ---
 
-## ✨ Features
+##  Features
 
 - **Modern Hero Section:** Features a bold, clear value proposition with dual Call-to-Action (CTA) buttons ("Start now" and "Take tour").
 - **Clean Navigation:** Includes a sleek header with an integrated logo, categorized navigation links, and a prominent "Contact us" action button.
@@ -20,14 +20,14 @@ StudyBuddy is a modern, clean, and responsive landing page designed for an educa
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **HTML5:** Semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`).
 - **CSS3:** Custom styling, flexbox layout systems and media query!.
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 ├── index.html          # Main HTML document
